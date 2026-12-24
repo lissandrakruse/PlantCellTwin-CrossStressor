@@ -1,0 +1,41 @@
+11 4 8 0.9581044366507063
+12 4 8 0.9600486783186759
+17 4 8 0.9698251852299526
+          contrast  n_genes  n_treat  n_control  module_delta_z  p_exact_two_sided  genes_up     q_BH
+             Shoot       12        5          5        1.079233           0.103175        12 0.412698
+         Hypocotyl       12        5          5        1.118569           0.055556        12 0.412698
+              Root       12        5          5        1.603171           0.015873        12      NaN
+Apollo11_8controls       12        4          8        0.306806           0.579798         8 0.927677
+Apollo11_4controls       12        4          4       -0.100596           0.828571         5 0.942857
+Apollo12_8controls       12        4          8        0.119784           0.761616         7 0.942857
+Apollo12_4controls       12        4          4       -0.432301           0.314286         4 0.628571
+Apollo17_8controls       12        4          8        0.484676           0.252525        10 0.628571
+Apollo17_4controls       12        4          4        0.021311           0.942857         7 0.942857
+Shoot 11 18140 0.1277
+Shoot 12 18140 0.0483
+Shoot 17 18140 0.1002
+Hypocotyl 11 18140 0.111
+Hypocotyl 12 18140 0.1006
+Hypocotyl 17 18140 0.1562
+Root 11 18140 -0.0537
+Root 12 18140 -0.0851
+Root 17 18140 -0.0885
+prior panel with positive direction in all regolith contrasts: ['AT2G35930', 'AT5G59820', 'AT1G19210', 'AT1G19180']
+excluded_sample  n_genes  n_treat  n_control  module_delta_z  p_exact_two_sided_descriptive  genes_up
+     GSM5691012       12        3          4        0.351579                       0.771429         8
+     GSM5691016       12        3          4       -0.153292                       0.800000         4
+     GSM5691020       12        3          4        0.020648                       0.971429         7
+     GSM5691024       12        3          4       -0.588640                       0.342857         3
+          prior_panel_symbol  Shoot_lfc  Hypocotyl_lfc  Root_lfc  positive_all_six_lunar_effects  positive_all_a11_exclusions
+AT2G35930              PUB23   1.216594       1.016445  1.499984                            True                         True
+AT5G59820              ZAT12   0.956953       1.009788  1.856597                            True                        False
+AT1G19210             ERF017   1.644041       2.479507  3.535258                            True                         True
+AT1G13260               RAV1   1.133680       0.912245  1.358179                           False                        False
+AT1G19180               JAZ1   0.666899       0.752093  1.191367                            True                         True
+AT2G44840              ERF13   0.758745       1.124681  2.333055                           False                        False
+AT1G28370              ERF11   0.720934       0.987367  1.347083                           False                        False
+AT5G47220               ERF2   0.992936       0.925809  1.665354                           False                        False
+AT3G45640               MPK3   0.618154       0.501918  0.853259                           False                        False
+AT1G80840             WRKY40   1.115502       1.573432  2.631718                           False                        False
+AT4G23810             WRKY53   0.414535       0.120460  1.388807                           False                        False
+AT5G27420              ATL31   1.314877       1.229764  1.509262                           False                        False

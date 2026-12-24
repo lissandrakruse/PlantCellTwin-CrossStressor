@@ -1,0 +1,8 @@
+OSD,filename,bytes,sha256,url
+7,OSD-7_metadata_OSD-7-ISA.zip,74028,7ebe119eb1f54a7bc7189e48a441f0e6bd054ed64e6a4ebca775ad25e45eec0c,https://osdr.nasa.gov/geode-py/ws/studies/OSD-7/download?source=datamanager&file=OSD-7_metadata_OSD-7-ISA.zip
+7,GLDS-7_array_microarray_v0_runsheet.csv,16778,61f86bd8be0f3d7e2917c228073c2bc4c69133d812fc9ae1a562aa659cb1e4e2,https://osdr.nasa.gov/geode-py/ws/studies/OSD-7/download?source=datamanager&file=GLDS-7_array_microarray_v0_runsheet.csv
+7,GLDS-7_array_normalized_expression_probeset_GLmicroarray.csv,20713095,7a5cbfa7242f69d5445a05c1c76cf8b3b1966fee09e64d9941e20910c158f4ea,https://osdr.nasa.gov/geode-py/ws/studies/OSD-7/download?source=datamanager&file=GLDS-7_array_normalized_expression_probeset_GLmicroarray.csv
+476,OSD-476_metadata_OSD-476-ISA.zip,131800,bd9d7a08e302db31ee3363b99e2a8c84fe780a8355ccc5ddb6a0f01ebe01cdf4,https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=OSD-476_metadata_OSD-476-ISA.zip
+476,GLDS-476_rna_seq_differential_expression_GLbulkRNAseq.csv,38048533,966f35cd56db2a679ab82c438895b52b65851f44118d7cedf573e25b53504dc7,https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=GLDS-476_rna_seq_differential_expression_GLbulkRNAseq.csv
+476,GLDS-476_rna_seq_contrasts_GLbulkRNAseq.csv,1079,ad58513f82737b6aeebc65ea0fc01d1f5f2594b3a8af61bb1da1078d29dc5733,https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=GLDS-476_rna_seq_contrasts_GLbulkRNAseq.csv
+476,GLDS-476_rna_seq_SampleTable_GLbulkRNAseq.csv,719,4afcd7d9a929643c800db934003c41f5d1934f548044631a6a2e608a7e6612c3,https://osdr.nasa.gov/geode-py/ws/studies/OSD-476/download?source=datamanager&file=GLDS-476_rna_seq_SampleTable_GLbulkRNAseq.csv
